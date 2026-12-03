@@ -948,7 +948,7 @@ function renderDarkMatterShop() {
 
     const purchaseStatus = [
         { id: "darkOrbGeneratorBuyButton", canBuy: canBuyDarkOrbGenerator() },
-        { id: "aMiracleBuyButton", canBuy: canBuyAMiracle() },
+        { id: "aMiracleBuyButton", canBuy: hasMiracle || canBuyAMiracle() },
         { id: "aDealWithTheChairmanBuyButton", canBuy: canBuyADealWithTheChairman() },
         { id: "aGiftFromGodBuyButton", canBuy: canBuyAGiftFromGod() },
         { id: "gottaBeFastBuyButton", canBuy: canBuyGottaBeFast() },
